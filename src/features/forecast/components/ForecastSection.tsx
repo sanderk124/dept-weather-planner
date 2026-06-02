@@ -9,9 +9,9 @@ export default async function ForecastSection() {
   return (
     <section
       aria-labelledby="forecast-title"
-      className="grid-section-left grid-row-forecast bg-panel"
+      className="col-span-4 grid grid-cols-subgrid bg-panel lg:col-span-8 lg:row-start-2"
     >
-      <div className="content-column flex flex-col py-8">
+      <div className="col-span-4 px-4 flex flex-col py-8 lg:col-start-3 lg:col-span-5 lg:px-0">
         <h2 id="forecast-title" className="text-heading-6 font-semi text-text-muted mb-4">
           Upcoming {UPCOMING_DAYS} days
         </h2>

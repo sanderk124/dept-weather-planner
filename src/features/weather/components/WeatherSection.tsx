@@ -12,9 +12,9 @@ export default async function WeatherSection() {
   return (
     <section
       aria-label="Weather and activities"
-      className="grid-section-right bg-panel lg:overflow-y-auto"
+      className="col-span-4 grid grid-cols-subgrid bg-panel lg:col-start-9 lg:col-span-8 lg:row-start-1 lg:row-span-2 lg:overflow-y-auto"
     >
-      <div className="content-column-right flex flex-col gap-8 py-8">
+      <div className="col-span-4 px-4 flex flex-col gap-8 py-8 lg:col-start-2 lg:col-span-5 lg:px-0">
         <WeatherCard
           temp={weather.temp}
           title={weather.title}
