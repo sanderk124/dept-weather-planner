@@ -1,6 +1,6 @@
 import { fahrenheitToCelsius } from "@/lib/functions/fahrenheitToCelsius";
 import { formatDate } from "@/lib/functions/formatDate";
-import { WeatherIcon } from "@/lib/functions/getWeatherIcon";
+import { WeatherIcon } from "@/components/ui/getWeatherIcon";
 import { ForecastDay } from "../schema/forecast.scheme";
 
 type Props = { day: ForecastDay };
@@ -15,7 +15,7 @@ export default function ForecastRow({ day }: Props) {
       </td>
 
       <td className="py-3 pr-3 text-text-muted ">
-        <WeatherIcon description={day.condition.description} size={18} aria-hidden="true" />
+      <WeatherIcon icon={day.condition.icon} size={18} aria-hidden="true" />
       </td>
 
       <td className=" py-3 pr-3 whitespace-nowrap" aria-label={`${day.condition.description}, ${toC(day.minTemp)}° to ${toC(day.maxTemp)}°`}>
