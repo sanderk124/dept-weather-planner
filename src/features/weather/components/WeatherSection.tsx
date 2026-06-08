@@ -1,12 +1,12 @@
-import { getThingsToDo } from "@/features/things-to-do/services/get-things-to-do";
-import ActivityList from "@/features/things-to-do/components/ActivityList";
+import { getActivities } from "@/features/activities/services/get-activities";
+import ActivityList from "@/features/activities/components/ActivityList";
 import { getWeather } from "../services/get-weather";
 import WeatherCard from "./WeatherCard";
 
 export default async function WeatherSection() {
   const [weather, { activities }] = await Promise.all([
     getWeather(),
-    getThingsToDo(),
+    getActivities(),
   ]);
 
   return (

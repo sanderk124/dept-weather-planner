@@ -1,4 +1,4 @@
-import { Activity } from "@/features/things-to-do/schema/activity.scheme";
+import { Activity } from "@/features/activities/schema/activity.scheme";
 
 export function isActivitySuitable(activity: Activity, temp: number): boolean {
     const minOk = activity.minTemp === null || temp >= activity.minTemp;

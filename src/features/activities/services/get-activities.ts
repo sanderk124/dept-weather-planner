@@ -1,6 +1,6 @@
 import { ActivitiesSchema } from "../schema/activity.scheme";
 
-export async function getThingsToDo() {
+export async function getActivities() {
   const res = await fetch(
     "https://dept-frontend-case.deptagency.com/api/get-things-to-do",
     { next: { revalidate: 1800 } }
