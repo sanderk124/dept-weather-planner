@@ -16,7 +16,7 @@ export default function ActivityItem({ activity, onClick }: Props) {
           src={activity.mainImageUrl}
           alt=""
           aria-hidden="true"
-          className="object-cover shrink-0"
+          className="h-20 w-32 object-cover shrink-0"
           width={120}
           height={80}
         />
