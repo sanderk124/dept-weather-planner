@@ -9,16 +9,12 @@ export default function Home() {
       <main className="w-full min-w-[320px]">
         <div className="mx-auto w-full max-w-[1440px]">
           <div className="grid grid-cols-4 gap-x-3 lg:min-h-screen lg:grid-cols-16 lg:grid-rows-[auto_1fr]">
-
             <IntroPanel />
             <ForecastSection />
-
             <WeatherSection />
-
           </div>
         </div>
       </main>
-
       <Footer />
     </>
   );
