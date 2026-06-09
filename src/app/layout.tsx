@@ -27,7 +27,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${lato.variable} h-full antialiased`}
+      className={`${lato.variable} h-full min-w-[320px] antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans bg-page text-text">{children}</body>
     </html>

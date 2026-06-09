@@ -6,9 +6,9 @@ import Footer from "@/components/layout/Footer";
 export default function Home() {
   return (
     <>
-      <main className="page-shell">
-        <div className="page-container">
-          <div className="app-grid lg:min-h-screen lg:grid-rows-layout">
+      <main className="w-full min-w-[320px]">
+        <div className="mx-auto w-full max-w-[1440px]">
+          <div className="grid grid-cols-4 gap-x-3 lg:min-h-screen lg:grid-cols-16 lg:grid-rows-[auto_1fr]">
 
             <IntroPanel />
             <ForecastSection />
